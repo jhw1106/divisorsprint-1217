@@ -54,7 +54,7 @@ def rho(n):
         y = c + 1
         r = 1
         g = 1
-        m = 128
+        m = 256  # larger gcd batches: fewer gcd calls on hard semiprimes
         while g == 1:
             x = y
             for _ in range(r):
